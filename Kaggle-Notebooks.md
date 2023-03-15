@@ -1,0 +1,1 @@
+- [Calculate FID](https://www.kaggle.com/code/george1aeillo/calculate-fid/)

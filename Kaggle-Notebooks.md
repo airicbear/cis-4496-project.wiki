@@ -3,3 +3,5 @@
 - [Best Submission](https://www.kaggle.com/code/nguyene/monet-cyclegan-tutorial-489942?scriptVersionId=120083006)
 - [All Submissions](https://www.kaggle.com/competitions/gan-getting-started/submissions)
 - [Calculate FID](https://www.kaggle.com/code/george1aeillo/calculate-fid/)
+- [Ukiyoe Training/Weight generation](https://www.kaggle.com/code/nguyene/ukiyoe-training-weight-generation)
+- [Ukiyoe Predictions](https://www.kaggle.com/code/nguyene/ukiyoe-predictions)

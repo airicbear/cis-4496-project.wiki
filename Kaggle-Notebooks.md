@@ -9,6 +9,7 @@
 
 - [Calculate FID](https://www.kaggle.com/code/george1aeillo/calculate-fid/)
 - [Ukiyoe Training/Weight generation](https://www.kaggle.com/code/george1aeillo/monet-cyclegan-tutorial-489942-6c6a32)
-- [Ukiyoe Predictions](https://www.kaggle.com/code/nguyene/ukiyoe-predictions)
+- [Monet Training/Weight generation](https://www.kaggle.com/code/george1aeillo/monet-submission-1)
 - [Cezanne Training/Weight generation](https://www.kaggle.com/george1aeillo/cezanne-training-weight-generation)
 - [VanGogh Training/Weight generation](https://www.kaggle.com/code/george1aeillo/vangogh-training-weight-generation)
+- [Ukiyoe Predictions](https://www.kaggle.com/code/nguyene/ukiyoe-predictions)

@@ -7,7 +7,7 @@
 
 ### Other artists (FID)
 
-- [Calculate FID](https://www.kaggle.com/code/george1aeillo/calculate-fid/)
+- [Calculate FID Ukioye](https://www.kaggle.com/george1aeillo/fid-calculation-for-ukiyoe)
 - [Ukiyoe Training/Weight generation](https://www.kaggle.com/code/george1aeillo/monet-cyclegan-tutorial-489942-6c6a32)
 - [Monet Training/Weight generation](https://www.kaggle.com/code/george1aeillo/monet-submission-1)
 - [Cezanne Training/Weight generation](https://www.kaggle.com/george1aeillo/cezanne-training-weight-generation)

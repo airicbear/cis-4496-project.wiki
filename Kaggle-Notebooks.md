@@ -12,4 +12,5 @@
 - [Monet Training/Weight generation](https://www.kaggle.com/code/george1aeillo/monet-submission-1)
 - [Cezanne Training/Weight generation](https://www.kaggle.com/george1aeillo/cezanne-training-weight-generation)
 - [VanGogh Training/Weight generation](https://www.kaggle.com/code/george1aeillo/vangogh-training-weight-generation)
+- [Monet Predictions](https://www.kaggle.com/code/nguyene/monet-predictions)
 - [Ukiyoe Predictions](https://www.kaggle.com/code/nguyene/ukiyoe-predictions)

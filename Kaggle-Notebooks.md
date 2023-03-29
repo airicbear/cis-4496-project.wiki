@@ -1,5 +1,3 @@
-# Kaggle Notebooks
-
 ### Competition (MiFID)
 
 - [Best Submission](https://www.kaggle.com/code/nguyene/monet-cyclegan-tutorial-489942?scriptVersionId=120083006)

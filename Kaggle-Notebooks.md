@@ -15,3 +15,4 @@
 - [Monet Predictions](https://www.kaggle.com/code/nguyene/monet-predictions)
 - [Ukiyoe Predictions](https://www.kaggle.com/code/nguyene/ukiyoe-predictions)
 - [Cezanne Predictions](https://www.kaggle.com/code/nguyene/cezanne-predictions)
+- [Vangogh Predictions](https://www.kaggle.com/code/nguyene/vangogh-predictions)

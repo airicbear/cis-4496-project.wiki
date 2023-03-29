@@ -15,3 +15,4 @@
 - [VanGogh Training/Weight generation](https://www.kaggle.com/code/george1aeillo/vangogh-training-weight-generation)
 - [Monet Predictions](https://www.kaggle.com/code/nguyene/monet-predictions)
 - [Ukiyoe Predictions](https://www.kaggle.com/code/nguyene/ukiyoe-predictions)
+- [Cezanne Predictions](https://www.kaggle.com/code/nguyene/cezanne-predictions)

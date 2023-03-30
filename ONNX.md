@@ -1,5 +1,12 @@
 ### Download CycleGAN PyTorch model
 
+Clone the original CycleGAN repository
+
+```
+git clone https://github.com/junyanz/pytorch-CycleGAN-and-pix2pix
+cd pytorch-CycleGAN-and-pix2pix
+```
+
 Run
 
 ```

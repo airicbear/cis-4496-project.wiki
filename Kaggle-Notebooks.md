@@ -7,6 +7,7 @@
 
 ### Other artists (FID)
 
+- [Calculate FID Monet (Competition)](https://www.kaggle.com/code/nguyene/fid-calculation-for-monet-competition?scriptVersionId=124353066)
 - [Calculate FID Monet](https://www.kaggle.com/code/george1aeillo/fid-calculation-for-monet)
 - [Calculate FID Ukioye](https://www.kaggle.com/george1aeillo/fid-calculation-for-ukiyoe)
 - [Calculate FID Cezanne](https://www.kaggle.com/code/george1aeillo/fid-calculation-for-cezanne)

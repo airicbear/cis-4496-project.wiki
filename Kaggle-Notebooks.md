@@ -1,6 +1,8 @@
 ### Competition (MiFID)
 
-- [Best Submission](https://www.kaggle.com/code/nguyene/monet-cyclegan-tutorial-489942?scriptVersionId=120083006)
+- [Final Demo Best Submission](https://www.kaggle.com/code/nguyene/monet-cyclegan-tutorial-489942?scriptVersionId=124318796)
+- [Demo 2 Best Submission](https://www.kaggle.com/code/nguyene/monet-cyclegan-tutorial-489942?scriptVersionId=120083006)
+- [Demo 1 Best Submission](https://www.kaggle.com/code/aablaze17/monet-cyclegan-tutorial?scriptVersionId=119188283)
 - [All Submissions](https://www.kaggle.com/competitions/gan-getting-started/submissions)
 
 ### Other artists (FID)

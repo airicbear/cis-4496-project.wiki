@@ -1,3 +1,5 @@
+## Steps
+
 1. Make changes to website in `vercel` branch.
 
 2. Stage and commit changes in `vercel` branch. (If needed, squash multiple commits into one)
